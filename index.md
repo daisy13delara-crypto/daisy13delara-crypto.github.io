@@ -33,6 +33,4 @@ them.
 
 ## Contact
 
-[GitHub profile](https://github.com/daisy13delara-crypto).
-[Email](daisy/.linette20delara@outlook.com).
-[LinkedIn](linkedin.com/in/daisy-de-lara).
+[GitHub](https://github.com/daisy13delara-crypto) · [Email](mailto:daisy.linette20delara@outlook.com) · [LinkedIn](https://www.linkedin.com/in/daisy-de-lara/)
